@@ -5,26 +5,33 @@ test_uint8_one_is_not_full_white (test_pipeline.ImageTests.test_uint8_one_is_not
 test_zero_one_mean_std (test_pipeline.ImageTests.test_zero_one_mean_std) ... ok
 test_all_missing_global_rejected (test_pipeline.PipelineTests.test_all_missing_global_rejected) ... ok
 test_all_missing_group_global_fallback (test_pipeline.PipelineTests.test_all_missing_group_global_fallback) ... ok
+test_calendar_day_cutoff_and_refund_only_account (test_pipeline.PipelineTests.test_calendar_day_cutoff_and_refund_only_account) ... ok
 test_duplicate_product_detected (test_pipeline.PipelineTests.test_duplicate_product_detected) ... ok
 test_frequency_proxy_same_day (test_pipeline.PipelineTests.test_frequency_proxy_same_day) ... ok
 test_hm_converter_preserves_complete_customer_histories (test_pipeline.PipelineTests.test_hm_converter_preserves_complete_customer_histories) ... ok
+test_image_estimate_does_not_overwrite_measurement (test_pipeline.PipelineTests.test_image_estimate_does_not_overwrite_measurement) ... ok
 test_image_key_cardinality_rejected (test_pipeline.PipelineTests.test_image_key_cardinality_rejected) ... ok
 test_invalid_dates_customer_and_amount_quarantined (test_pipeline.PipelineTests.test_invalid_dates_customer_and_amount_quarantined) ... ok
 test_iqr_exact_boundaries (test_pipeline.PipelineTests.test_iqr_exact_boundaries) ... ok
 test_join_cardinality_and_leading_zero (test_pipeline.PipelineTests.test_join_cardinality_and_leading_zero) ... ok
 test_ledger_cannot_be_imputed (test_pipeline.PipelineTests.test_ledger_cannot_be_imputed) ... ok
+test_line_iqr_and_invalid_threshold (test_pipeline.PipelineTests.test_line_iqr_and_invalid_threshold) ... ok
 test_missing_image_is_reported (test_pipeline.PipelineTests.test_missing_image_is_reported) ... ok
 test_order_frequency_same_day_and_multi_item (test_pipeline.PipelineTests.test_order_frequency_same_day_and_multi_item) ... ok
+test_product_summary_excludes_sales_weights_and_imputed_photos (test_pipeline.PipelineTests.test_product_summary_excludes_sales_weights_and_imputed_photos) ... ok
 test_raw_data_unchanged_and_idempotent (test_pipeline.PipelineTests.test_raw_data_unchanged_and_idempotent) ... ok
 test_refund_net_amount_not_purchase_frequency (test_pipeline.PipelineTests.test_refund_net_amount_not_purchase_frequency) ... ok
+test_sample_cache_mismatch_and_output_collision (test_pipeline.PipelineTests.test_sample_cache_mismatch_and_output_collision) ... ok
+test_sample_currency_selection_keeps_entire_histories (test_pipeline.PipelineTests.test_sample_currency_selection_keeps_entire_histories) ... ok
 test_segments_reconcile_and_four_groups (test_pipeline.PipelineTests.test_segments_reconcile_and_four_groups) ... ok
 test_synthetic_guard (test_pipeline.PipelineTests.test_synthetic_guard) ... ok
 test_tie_score_and_reverse_r (test_pipeline.PipelineTests.test_tie_score_and_reverse_r) ... ok
+test_unavailable_photos_cannot_pass (test_pipeline.PipelineTests.test_unavailable_photos_cannot_pass) ... ok
 test_unmatched_product_detected (test_pipeline.PipelineTests.test_unmatched_product_detected) ... ok
 test_vip_priority_and_single_assignment (test_pipeline.PipelineTests.test_vip_priority_and_single_assignment) ... ok
 test_zero_iqr (test_pipeline.PipelineTests.test_zero_iqr) ... ok
 
 ----------------------------------------------------------------------
-Ran 25 tests in 2.653s
+Ran 32 tests in 3.853s
 
 OK

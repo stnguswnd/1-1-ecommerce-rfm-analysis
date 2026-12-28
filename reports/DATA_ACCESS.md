@@ -1,4 +1,8 @@
-# 실데이터 접근 기록
+# Microsoft 공개 상품·거래 샘플과 기업 원장 접근 조사
+
+[Microsoft AdventureWorksDW](https://github.com/microsoft/sql-server-samples/tree/7f0630c531f83af7b78e371e55401c71b2c0de9c/samples/databases/adventure-works/data-warehouse-install-script)에서 5개 CSV를 확보했다. 원문이 허용한 공개 예제 데이터로 [분석](aw/analysis.md)을 마쳤다. [원본 해시와 버전](aw/source.json)을 검증했고, 아래 기록은 별도 실사업자 원장에 대한 이전 접근 조사다.
+
+## 기업 원장 조사 이력
 
 2026-12-28 확인. 실데이터 결합 분석은 **BLOCKED**이며 합성 fixture 성적을 실측으로 집계하지 않는다. 이미지·고객 키가 연결되는 원본 제공물은 작업 폴더에 없었다.
 

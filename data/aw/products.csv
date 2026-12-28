@@ -1,0 +1,159 @@
+product_id,sku,product_name,price,version_start,subcategory,category,image_key
+214,HL-U509-R,"Sport-100 Helmet, Red",34.9900,2013-07-01 00:00:00.000,Helmets,Accessories,
+217,HL-U509,"Sport-100 Helmet, Black",34.9900,2013-07-01 00:00:00.000,Helmets,Accessories,
+222,HL-U509-B,"Sport-100 Helmet, Blue",34.9900,2013-07-01 00:00:00.000,Helmets,Accessories,
+225,CA-1098,AWC Logo Cap,8.9900,2013-07-01 00:00:00.000,Caps,Clothing,
+228,LJ-0192-S,"Long-Sleeve Logo Jersey, S",49.9900,2013-07-01 00:00:00.000,Jerseys,Clothing,228.gif
+231,LJ-0192-M,"Long-Sleeve Logo Jersey, M",49.9900,2013-07-01 00:00:00.000,Jerseys,Clothing,231.gif
+234,LJ-0192-L,"Long-Sleeve Logo Jersey, L",49.9900,2013-07-01 00:00:00.000,Jerseys,Clothing,234.gif
+237,LJ-0192-X,"Long-Sleeve Logo Jersey, XL",49.9900,2013-07-01 00:00:00.000,Jerseys,Clothing,237.gif
+310,BK-R93R-62,"Road-150 Red, 62",3578.2700,2011-07-01 00:00:00.000,Road Bikes,Bikes,310.gif
+311,BK-R93R-44,"Road-150 Red, 44",3578.2700,2011-07-01 00:00:00.000,Road Bikes,Bikes,311.gif
+312,BK-R93R-48,"Road-150 Red, 48",3578.2700,2011-07-01 00:00:00.000,Road Bikes,Bikes,312.gif
+313,BK-R93R-52,"Road-150 Red, 52",3578.2700,2011-07-01 00:00:00.000,Road Bikes,Bikes,313.gif
+314,BK-R93R-56,"Road-150 Red, 56",3578.2700,2011-07-01 00:00:00.000,Road Bikes,Bikes,314.gif
+320,BK-R50R-58,"Road-650 Red, 58",699.0982,2011-07-01 00:00:00.000,Road Bikes,Bikes,320.gif
+321,BK-R50R-58,"Road-650 Red, 58",782.9900,2012-07-01 00:00:00.000,Road Bikes,Bikes,321.gif
+322,BK-R50R-60,"Road-650 Red, 60",699.0982,2011-07-01 00:00:00.000,Road Bikes,Bikes,322.gif
+323,BK-R50R-60,"Road-650 Red, 60",782.9900,2012-07-01 00:00:00.000,Road Bikes,Bikes,323.gif
+324,BK-R50R-62,"Road-650 Red, 62",699.0982,2011-07-01 00:00:00.000,Road Bikes,Bikes,324.gif
+325,BK-R50R-62,"Road-650 Red, 62",782.9900,2012-07-01 00:00:00.000,Road Bikes,Bikes,325.gif
+326,BK-R50R-44,"Road-650 Red, 44",699.0982,2011-07-01 00:00:00.000,Road Bikes,Bikes,326.gif
+327,BK-R50R-44,"Road-650 Red, 44",782.9900,2012-07-01 00:00:00.000,Road Bikes,Bikes,327.gif
+328,BK-R50R-48,"Road-650 Red, 48",699.0982,2011-07-01 00:00:00.000,Road Bikes,Bikes,328.gif
+329,BK-R50R-48,"Road-650 Red, 48",782.9900,2012-07-01 00:00:00.000,Road Bikes,Bikes,329.gif
+330,BK-R50R-52,"Road-650 Red, 52",699.0982,2011-07-01 00:00:00.000,Road Bikes,Bikes,330.gif
+331,BK-R50R-52,"Road-650 Red, 52",782.9900,2012-07-01 00:00:00.000,Road Bikes,Bikes,331.gif
+332,BK-R50B-58,"Road-650 Black, 58",699.0982,2011-07-01 00:00:00.000,Road Bikes,Bikes,332.gif
+333,BK-R50B-58,"Road-650 Black, 58",782.9900,2012-07-01 00:00:00.000,Road Bikes,Bikes,333.gif
+334,BK-R50B-60,"Road-650 Black, 60",699.0982,2011-07-01 00:00:00.000,Road Bikes,Bikes,334.gif
+335,BK-R50B-60,"Road-650 Black, 60",782.9900,2012-07-01 00:00:00.000,Road Bikes,Bikes,335.gif
+336,BK-R50B-62,"Road-650 Black, 62",699.0982,2011-07-01 00:00:00.000,Road Bikes,Bikes,336.gif
+337,BK-R50B-62,"Road-650 Black, 62",782.9900,2012-07-01 00:00:00.000,Road Bikes,Bikes,337.gif
+338,BK-R50B-44,"Road-650 Black, 44",699.0982,2011-07-01 00:00:00.000,Road Bikes,Bikes,338.gif
+339,BK-R50B-44,"Road-650 Black, 44",782.9900,2012-07-01 00:00:00.000,Road Bikes,Bikes,339.gif
+340,BK-R50B-48,"Road-650 Black, 48",699.0982,2011-07-01 00:00:00.000,Road Bikes,Bikes,340.gif
+341,BK-R50B-48,"Road-650 Black, 48",782.9900,2012-07-01 00:00:00.000,Road Bikes,Bikes,341.gif
+342,BK-R50B-52,"Road-650 Black, 52",699.0982,2011-07-01 00:00:00.000,Road Bikes,Bikes,342.gif
+343,BK-R50B-52,"Road-650 Black, 52",782.9900,2012-07-01 00:00:00.000,Road Bikes,Bikes,343.gif
+344,BK-M82S-38,"Mountain-100 Silver, 38",3399.9900,2011-07-01 00:00:00.000,Mountain Bikes,Bikes,344.gif
+345,BK-M82S-42,"Mountain-100 Silver, 42",3399.9900,2011-07-01 00:00:00.000,Mountain Bikes,Bikes,345.gif
+346,BK-M82S-44,"Mountain-100 Silver, 44",3399.9900,2011-07-01 00:00:00.000,Mountain Bikes,Bikes,346.gif
+347,BK-M82S-48,"Mountain-100 Silver, 48",3399.9900,2011-07-01 00:00:00.000,Mountain Bikes,Bikes,347.gif
+348,BK-M82B-38,"Mountain-100 Black, 38",3374.9900,2011-07-01 00:00:00.000,Mountain Bikes,Bikes,348.gif
+349,BK-M82B-42,"Mountain-100 Black, 42",3374.9900,2011-07-01 00:00:00.000,Mountain Bikes,Bikes,349.gif
+350,BK-M82B-44,"Mountain-100 Black, 44",3374.9900,2011-07-01 00:00:00.000,Mountain Bikes,Bikes,350.gif
+351,BK-M82B-48,"Mountain-100 Black, 48",3374.9900,2011-07-01 00:00:00.000,Mountain Bikes,Bikes,351.gif
+352,BK-M68S-38,"Mountain-200 Silver, 38",2071.4196,2012-07-01 00:00:00.000,Mountain Bikes,Bikes,352.gif
+353,BK-M68S-38,"Mountain-200 Silver, 38",2319.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,353.gif
+354,BK-M68S-42,"Mountain-200 Silver, 42",2071.4196,2012-07-01 00:00:00.000,Mountain Bikes,Bikes,354.gif
+355,BK-M68S-42,"Mountain-200 Silver, 42",2319.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,355.gif
+356,BK-M68S-46,"Mountain-200 Silver, 46",2071.4196,2012-07-01 00:00:00.000,Mountain Bikes,Bikes,356.gif
+357,BK-M68S-46,"Mountain-200 Silver, 46",2319.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,357.gif
+358,BK-M68B-38,"Mountain-200 Black, 38",2049.0982,2012-07-01 00:00:00.000,Mountain Bikes,Bikes,358.gif
+359,BK-M68B-38,"Mountain-200 Black, 38",2294.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,359.gif
+360,BK-M68B-42,"Mountain-200 Black, 42",2049.0982,2012-07-01 00:00:00.000,Mountain Bikes,Bikes,360.gif
+361,BK-M68B-42,"Mountain-200 Black, 42",2294.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,361.gif
+362,BK-M68B-46,"Mountain-200 Black, 46",2049.0982,2012-07-01 00:00:00.000,Mountain Bikes,Bikes,362.gif
+363,BK-M68B-46,"Mountain-200 Black, 46",2294.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,363.gif
+368,BK-R89R-44,"Road-250 Red, 44",2443.3500,2012-07-01 00:00:00.000,Road Bikes,Bikes,368.gif
+369,BK-R89R-48,"Road-250 Red, 48",2443.3500,2012-07-01 00:00:00.000,Road Bikes,Bikes,369.gif
+370,BK-R89R-52,"Road-250 Red, 52",2443.3500,2012-07-01 00:00:00.000,Road Bikes,Bikes,370.gif
+371,BK-R89R-58,"Road-250 Red, 58",2181.5625,2012-07-01 00:00:00.000,Road Bikes,Bikes,371.gif
+372,BK-R89R-58,"Road-250 Red, 58",2443.3500,2013-07-01 00:00:00.000,Road Bikes,Bikes,372.gif
+373,BK-R89B-44,"Road-250 Black, 44",2181.5625,2012-07-01 00:00:00.000,Road Bikes,Bikes,373.gif
+374,BK-R89B-44,"Road-250 Black, 44",2443.3500,2013-07-01 00:00:00.000,Road Bikes,Bikes,374.gif
+375,BK-R89B-48,"Road-250 Black, 48",2181.5625,2012-07-01 00:00:00.000,Road Bikes,Bikes,375.gif
+376,BK-R89B-48,"Road-250 Black, 48",2443.3500,2013-07-01 00:00:00.000,Road Bikes,Bikes,376.gif
+377,BK-R89B-52,"Road-250 Black, 52",2181.5625,2012-07-01 00:00:00.000,Road Bikes,Bikes,377.gif
+378,BK-R89B-52,"Road-250 Black, 52",2443.3500,2013-07-01 00:00:00.000,Road Bikes,Bikes,378.gif
+379,BK-R89B-58,"Road-250 Black, 58",2181.5625,2012-07-01 00:00:00.000,Road Bikes,Bikes,379.gif
+380,BK-R89B-58,"Road-250 Black, 58",2443.3500,2013-07-01 00:00:00.000,Road Bikes,Bikes,380.gif
+381,BK-R64Y-38,"Road-550-W Yellow, 38",1000.4375,2012-07-01 00:00:00.000,Road Bikes,Bikes,381.gif
+382,BK-R64Y-38,"Road-550-W Yellow, 38",1120.4900,2013-07-01 00:00:00.000,Road Bikes,Bikes,382.gif
+383,BK-R64Y-40,"Road-550-W Yellow, 40",1000.4375,2012-07-01 00:00:00.000,Road Bikes,Bikes,383.gif
+384,BK-R64Y-40,"Road-550-W Yellow, 40",1120.4900,2013-07-01 00:00:00.000,Road Bikes,Bikes,384.gif
+385,BK-R64Y-42,"Road-550-W Yellow, 42",1000.4375,2012-07-01 00:00:00.000,Road Bikes,Bikes,385.gif
+386,BK-R64Y-42,"Road-550-W Yellow, 42",1120.4900,2013-07-01 00:00:00.000,Road Bikes,Bikes,386.gif
+387,BK-R64Y-44,"Road-550-W Yellow, 44",1000.4375,2012-07-01 00:00:00.000,Road Bikes,Bikes,387.gif
+388,BK-R64Y-44,"Road-550-W Yellow, 44",1120.4900,2013-07-01 00:00:00.000,Road Bikes,Bikes,388.gif
+389,BK-R64Y-48,"Road-550-W Yellow, 48",1000.4375,2012-07-01 00:00:00.000,Road Bikes,Bikes,389.gif
+390,BK-R64Y-48,"Road-550-W Yellow, 48",1120.4900,2013-07-01 00:00:00.000,Road Bikes,Bikes,390.gif
+463,GL-H102-S,"Half-Finger Gloves, S",24.4900,2013-07-01 00:00:00.000,Gloves,Clothing,
+465,GL-H102-M,"Half-Finger Gloves, M",24.4900,2013-07-01 00:00:00.000,Gloves,Clothing,
+467,GL-H102-L,"Half-Finger Gloves, L",24.4900,2013-07-01 00:00:00.000,Gloves,Clothing,
+471,VE-C304-S,"Classic Vest, S",63.5000,2013-07-01 00:00:00.000,Vests,Clothing,
+472,VE-C304-M,"Classic Vest, M",63.5000,2013-07-01 00:00:00.000,Vests,Clothing,
+473,VE-C304-L,"Classic Vest, L",63.5000,2013-07-01 00:00:00.000,Vests,Clothing,
+474,SH-W890-S,"Women's Mountain Shorts, S",69.9900,2013-07-01 00:00:00.000,Shorts,Clothing,474.gif
+475,SH-W890-M,"Women's Mountain Shorts, M",69.9900,2013-07-01 00:00:00.000,Shorts,Clothing,475.gif
+476,SH-W890-L,"Women's Mountain Shorts, L",69.9900,2013-07-01 00:00:00.000,Shorts,Clothing,476.gif
+477,WB-H098,Water Bottle - 30 oz.,4.9900,2013-07-01 00:00:00.000,Bottles and Cages,Accessories,477.gif
+478,BC-M005,Mountain Bottle Cage,9.9900,2013-07-01 00:00:00.000,Bottles and Cages,Accessories,
+479,BC-R205,Road Bottle Cage,8.9900,2013-07-01 00:00:00.000,Bottles and Cages,Accessories,479.gif
+480,PK-7098,Patch Kit/8 Patches,2.2900,2013-07-01 00:00:00.000,Tires and Tubes,Accessories,480.gif
+481,SO-R809-M,"Racing Socks, M",8.9900,2013-07-01 00:00:00.000,Socks,Clothing,
+482,SO-R809-L,"Racing Socks, L",8.9900,2013-07-01 00:00:00.000,Socks,Clothing,
+483,RA-H123,Hitch Rack - 4-Bike,120.0000,2013-07-01 00:00:00.000,Bike Racks,Accessories,
+484,CL-9009,Bike Wash - Dissolver,7.9500,2013-07-01 00:00:00.000,Cleaners,Accessories,
+485,FE-6654,Fender Set - Mountain,21.9800,2013-07-01 00:00:00.000,Fenders,Accessories,
+486,ST-1401,All-Purpose Bike Stand,159.0000,2013-07-01 00:00:00.000,Bike Stands,Accessories,
+487,HY-1023-70,Hydration Pack - 70 oz.,54.9900,2013-07-01 00:00:00.000,Hydration Packs,Accessories,
+488,SJ-0194-S,"Short-Sleeve Classic Jersey, S",53.9900,2013-07-01 00:00:00.000,Jerseys,Clothing,488.gif
+489,SJ-0194-M,"Short-Sleeve Classic Jersey, M",53.9900,2013-07-01 00:00:00.000,Jerseys,Clothing,489.gif
+490,SJ-0194-L,"Short-Sleeve Classic Jersey, L",53.9900,2013-07-01 00:00:00.000,Jerseys,Clothing,490.gif
+491,SJ-0194-X,"Short-Sleeve Classic Jersey, XL",53.9900,2013-07-01 00:00:00.000,Jerseys,Clothing,491.gif
+528,TT-M928,Mountain Tire Tube,4.9900,2013-07-01 00:00:00.000,Tires and Tubes,Accessories,
+529,TT-R982,Road Tire Tube,3.9900,2013-07-01 00:00:00.000,Tires and Tubes,Accessories,
+530,TT-T092,Touring Tire Tube,4.9900,2013-07-01 00:00:00.000,Tires and Tubes,Accessories,530.gif
+535,TI-M267,LL Mountain Tire,24.9900,2013-07-01 00:00:00.000,Tires and Tubes,Accessories,
+536,TI-M602,ML Mountain Tire,29.9900,2013-07-01 00:00:00.000,Tires and Tubes,Accessories,
+537,TI-M823,HL Mountain Tire,35.0000,2013-07-01 00:00:00.000,Tires and Tubes,Accessories,537.gif
+538,TI-R092,LL Road Tire,21.4900,2013-07-01 00:00:00.000,Tires and Tubes,Accessories,
+539,TI-R628,ML Road Tire,24.9900,2013-07-01 00:00:00.000,Tires and Tubes,Accessories,
+540,TI-R982,HL Road Tire,32.6000,2013-07-01 00:00:00.000,Tires and Tubes,Accessories,540.gif
+541,TI-T723,Touring Tire,28.9900,2013-07-01 00:00:00.000,Tires and Tubes,Accessories,
+560,BK-T44U-60,"Touring-2000 Blue, 60",1214.8500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,560.gif
+561,BK-T79Y-46,"Touring-1000 Yellow, 46",2384.0700,2013-07-01 00:00:00.000,Touring Bikes,Bikes,561.gif
+562,BK-T79Y-50,"Touring-1000 Yellow, 50",2384.0700,2013-07-01 00:00:00.000,Touring Bikes,Bikes,562.gif
+563,BK-T79Y-54,"Touring-1000 Yellow, 54",2384.0700,2013-07-01 00:00:00.000,Touring Bikes,Bikes,563.gif
+564,BK-T79Y-60,"Touring-1000 Yellow, 60",2384.0700,2013-07-01 00:00:00.000,Touring Bikes,Bikes,564.gif
+565,BK-T18U-54,"Touring-3000 Blue, 54",742.3500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,565.gif
+566,BK-T18U-58,"Touring-3000 Blue, 58",742.3500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,566.gif
+567,BK-T18U-62,"Touring-3000 Blue, 62",742.3500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,567.gif
+568,BK-T18Y-44,"Touring-3000 Yellow, 44",742.3500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,568.gif
+569,BK-T18Y-50,"Touring-3000 Yellow, 50",742.3500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,569.gif
+570,BK-T18Y-54,"Touring-3000 Yellow, 54",742.3500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,570.gif
+571,BK-T18Y-58,"Touring-3000 Yellow, 58",742.3500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,571.gif
+572,BK-T18Y-62,"Touring-3000 Yellow, 62",742.3500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,572.gif
+573,BK-T79U-46,"Touring-1000 Blue, 46",2384.0700,2013-07-01 00:00:00.000,Touring Bikes,Bikes,573.gif
+574,BK-T79U-50,"Touring-1000 Blue, 50",2384.0700,2013-07-01 00:00:00.000,Touring Bikes,Bikes,574.gif
+575,BK-T79U-54,"Touring-1000 Blue, 54",2384.0700,2013-07-01 00:00:00.000,Touring Bikes,Bikes,575.gif
+576,BK-T79U-60,"Touring-1000 Blue, 60",2384.0700,2013-07-01 00:00:00.000,Touring Bikes,Bikes,576.gif
+577,BK-T44U-46,"Touring-2000 Blue, 46",1214.8500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,577.gif
+578,BK-T44U-50,"Touring-2000 Blue, 50",1214.8500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,578.gif
+579,BK-T44U-54,"Touring-2000 Blue, 54",1214.8500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,579.gif
+580,BK-R79Y-40,"Road-350-W Yellow, 40",1700.9900,2013-07-01 00:00:00.000,Road Bikes,Bikes,580.gif
+581,BK-R79Y-42,"Road-350-W Yellow, 42",1700.9900,2013-07-01 00:00:00.000,Road Bikes,Bikes,581.gif
+582,BK-R79Y-44,"Road-350-W Yellow, 44",1700.9900,2013-07-01 00:00:00.000,Road Bikes,Bikes,582.gif
+583,BK-R79Y-48,"Road-350-W Yellow, 48",1700.9900,2013-07-01 00:00:00.000,Road Bikes,Bikes,583.gif
+584,BK-R19B-58,"Road-750 Black, 58",539.9900,2013-07-01 00:00:00.000,Road Bikes,Bikes,584.gif
+585,BK-T18U-44,"Touring-3000 Blue, 44",742.3500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,585.gif
+586,BK-T18U-50,"Touring-3000 Blue, 50",742.3500,2013-07-01 00:00:00.000,Touring Bikes,Bikes,586.gif
+587,BK-M38S-38,"Mountain-400-W Silver, 38",769.4900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,587.gif
+588,BK-M38S-40,"Mountain-400-W Silver, 40",769.4900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,588.gif
+589,BK-M38S-42,"Mountain-400-W Silver, 42",769.4900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,589.gif
+590,BK-M38S-46,"Mountain-400-W Silver, 46",769.4900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,590.gif
+591,BK-M18S-40,"Mountain-500 Silver, 40",564.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,
+592,BK-M18S-42,"Mountain-500 Silver, 42",564.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,
+593,BK-M18S-44,"Mountain-500 Silver, 44",564.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,
+594,BK-M18S-48,"Mountain-500 Silver, 48",564.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,
+595,BK-M18S-52,"Mountain-500 Silver, 52",564.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,
+596,BK-M18B-40,"Mountain-500 Black, 40",539.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,
+597,BK-M18B-42,"Mountain-500 Black, 42",539.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,
+598,BK-M18B-44,"Mountain-500 Black, 44",539.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,
+599,BK-M18B-48,"Mountain-500 Black, 48",539.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,
+600,BK-M18B-52,"Mountain-500 Black, 52",539.9900,2013-07-01 00:00:00.000,Mountain Bikes,Bikes,
+604,BK-R19B-44,"Road-750 Black, 44",539.9900,2013-07-01 00:00:00.000,Road Bikes,Bikes,604.gif
+605,BK-R19B-48,"Road-750 Black, 48",539.9900,2013-07-01 00:00:00.000,Road Bikes,Bikes,605.gif
+606,BK-R19B-52,"Road-750 Black, 52",539.9900,2013-07-01 00:00:00.000,Road Bikes,Bikes,606.gif

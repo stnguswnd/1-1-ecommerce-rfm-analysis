@@ -1,0 +1,24 @@
+{
+  "kind": "public_sample",
+  "source": "Microsoft AdventureWorksDW",
+  "url": "https://raw.githubusercontent.com/microsoft/sql-server-samples/7f0630c531f83af7b78e371e55401c71b2c0de9c/samples/databases/adventure-works/data-warehouse-install-script/",
+  "license": "https://github.com/microsoft/sql-server-samples/blob/7f0630c531f83af7b78e371e55401c71b2c0de9c/license.txt",
+  "sha256": {
+    "DimProduct": "8e06a201098caef67bf6e38a93042738329d9fba5dac0f3dedb3dffbdac5c4f5",
+    "DimProductCategory": "1caaa9b3d7fcc7f238b1216115a502caaad5b9ca9ca035df098db515393c069d",
+    "DimProductSubcategory": "4496a2e75fc0279f80acb8b68a8a4e68f88b24271973f4a457e30e1a96cc1f90",
+    "DimCurrency": "9ff911e2d0447204806722e736d74e9686faad7c68b9fe896446ed83264239f6",
+    "FactInternetSales": "0f87171a41f56a40d7f5f6261286e3dde83c88178fff5d55a36636e6150ed3be"
+  },
+  "prepared_utc": "2026-12-28T08:10:18.821766+00:00",
+  "unit": "USD",
+  "selection": "All purchase histories exclusively in USD. No random sampling.",
+  "source_rows": 60398,
+  "selected_rows": 32152,
+  "customers": 11418,
+  "products": 158,
+  "unique_skus": 130,
+  "unique_photos": 22,
+  "missing_images": 35,
+  "placeholder_sha256": "f304005422457a5967287ad82c2e64909093ef5f2fc7e1e41a2d465213e0b969"
+}

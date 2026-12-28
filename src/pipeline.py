@@ -114,7 +114,7 @@ class DataAnalyzer:
     def handle_missing_values(self, strategy='group_median', group_col='category', column='price'):
         if strategy != 'group_median' or column in ('customer_id', 'amount'):
             raise ValueError('only group_median on a non-ledger numeric feature is allowed')
-        values = pd.to_numeric(self.products[column], errors='coerce')
+        values = pd.to_numeric(self.products[column], errors='coerce').replace([np.inf, -np.inf], np.nan)
         if values.dropna().empty:
             raise ValueError('global median is missing')
         global_median = values.median()
@@ -158,10 +158,12 @@ class DataAnalyzer:
         self.quality['missing_product_images'] = int(self.products.image_mean.isna().sum())
         return self.data
 
-    def detect_outliers(self, column, threshold=1.5):
-        if threshold < 0:
-            raise ValueError('threshold must be nonnegative')
-        values = self.products[column]
+    def detect_outliers(self, column, threshold=1.5, *, level='products'):
+        if not np.isfinite(threshold) or threshold < 0:
+            raise ValueError('threshold must be finite and nonnegative')
+        if level not in ('products', 'transactions'):
+            raise ValueError('choose products or transactions')
+        values = (self.products if level == 'products' else self.transactions)[column]
         q1, q3 = values.quantile([.25, .75])
         iqr = q3-q1
         self.outlier_bounds = (float(q1-threshold*iqr), float(q3+threshold*iqr))
@@ -169,14 +171,16 @@ class DataAnalyzer:
 
     def calculate_rfm(self, customer_col='customer_id', date_col='order_date', amount_col='amount', as_of=None):
         t = self.transactions.copy(deep=True)
-        reference = pd.Timestamp(as_of) if as_of is not None else t[date_col].max()
+        # The cutoff and recency metric are defined in calendar days.
+        t[date_col] = t[date_col].dt.normalize()
+        reference = pd.Timestamp(as_of).normalize() if as_of is not None else t[date_col].max()
         t = t.loc[t[date_col] <= reference]
         if t.empty:
             raise ValueError('no transactions on or before as_of')
         purchases = t.loc[t[amount_col] > 0]
         if purchases.empty:
             raise ValueError('no positive purchases for R/F')
-        if 'order_id' in t and t.order_id.notna().all():
+        if 'order_id' in purchases and purchases.order_id.notna().all():
             frequency = purchases.groupby(customer_col).order_id.nunique()
             frequency_basis = 'unique order_id among positive purchases'
         else:
@@ -194,10 +198,21 @@ class DataAnalyzer:
         segments = rfm.groupby('segment').agg(customers=('M','size'), mean_R=('R','mean'), mean_F=('F','mean'),
                                             mean_M=('M','mean'), revenue=('M','sum'))
         segments['revenue_share'] = segments.revenue / rfm.M.sum() if rfm.M.sum() else np.nan
-        if segments.customers.sum() != len(rfm) or not np.isclose(segments.revenue.sum(), rfm.M.sum()):
+        reconciled = segments.revenue.sum() + totals.loc[orphan].sum()
+        if (segments.customers.sum() + len(orphan) != t[customer_col].nunique() or
+                not np.isclose(reconciled, t[amount_col].sum(), rtol=1e-12, atol=1e-8)):
             raise AssertionError('segment reconciliation failed')
         self.quality.update(as_of=str(reference), frequency_basis=frequency_basis,
                             refund_only_customers=len(orphan), refund_only_amount=float(totals.loc[orphan].sum()),
                             rfm_amount=float(rfm.M.sum()), rfm_customers=len(rfm), segment_count=len(segments))
         self.rfm, self.segments = rfm, segments
         return rfm
+
+    def summarize_products(self, columns=('price', 'image_mean', 'image_std', 'name_length')):
+        """Return product-level descriptive statistics and pairwise Pearson correlations.
+
+        Each product version contributes once, regardless of the number of orders.
+        The image mean estimate is deliberately excluded from the default columns.
+        """
+        frame = self.products.loc[:, list(columns)]
+        return frame.describe(percentiles=[.25, .5, .75]), frame.corr(method='pearson')

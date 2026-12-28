@@ -7,6 +7,7 @@ import pandas as pd
 from pandas.testing import assert_frame_equal
 from src.pipeline import DataAnalyzer, normalize_image, image_statistics, rank_score, assign_segments, parse_array
 from src.prepare import synthetic_fixture, convert_hm
+from src.adventureworks import usd_customers, prepare, read_table
 from src.run import run
 
 
@@ -143,6 +144,60 @@ class PipelineTests(unittest.TestCase):
         self.assertTrue(converted.product_id.str.startswith('0').all())
         self.assertEqual(converted.customer_id.nunique(),2)
         with self.assertRaises(FileExistsError): convert_hm(source,dest,2,42)
+
+    def test_sample_currency_selection_keeps_entire_histories(self):
+        t=pd.DataFrame({'customer_id':list('aabbcc'), 'currency_key':['100','100','100','6','100',None]})
+        self.assertEqual(usd_customers(t,'100').customer_id.tolist(),['a','a'])
+
+    def test_sample_cache_mismatch_and_output_collision(self):
+        (self.root/'DimProduct.csv').write_bytes(b'unexpected')
+        with self.assertRaisesRegex(ValueError,'SHA-256'):
+            read_table(self.root,'DimProduct',{0:'product_id'})
+        with self.assertRaises(FileExistsError):
+            prepare(self.root,self.root)
+
+    def test_image_estimate_does_not_overwrite_measurement(self):
+        self.a.add_features()
+        p=self.a.products
+        p.loc[0,'image_mean']=np.nan
+        p['image_mean_estimate']=p.image_mean
+        self.a.handle_missing_values(column='image_mean_estimate')
+        self.assertTrue(pd.isna(p.loc[0,'image_mean']))
+        self.assertEqual(p.loc[0,'image_mean_estimate'],p.loc[p.category=='Group0','image_mean'].median())
+
+    def test_calendar_day_cutoff_and_refund_only_account(self):
+        self.a.transactions=pd.DataFrame({'customer_id':['a','b','b','c'],'order_id':['x','y','z',None],
+            'order_date':pd.to_datetime(['2025-01-01 23:30','2025-01-02 01:20','2025-01-02 10:20','2025-01-02 12:00']),
+            'amount':[11,13,17,-3]})
+        r=self.a.calculate_rfm(as_of='2025-01-02')
+        self.assertEqual(r.loc['a','R'],1)
+        self.assertEqual(r.loc['b','F'],2)
+        self.assertEqual(self.a.quality['refund_only_amount'],-3)
+        self.assertEqual(self.a.quality['rfm_amount'],41)
+
+    def test_line_iqr_and_invalid_threshold(self):
+        self.a.transactions=pd.DataFrame({'amount':[2,2,2,2,100]})
+        self.assertEqual(self.a.detect_outliers('amount',level='transactions').sum(),1)
+        self.assertEqual(self.a.transactions.amount.sum(),108)
+        with self.assertRaises(ValueError): self.a.detect_outliers('price',np.nan)
+
+    def test_unavailable_photos_cannot_pass(self):
+        (self.root/'images.npy').unlink()
+        with self.assertRaisesRegex(ValueError, 'photos'):
+            run(self.root,self.root/'results',self.root/'figures',allow_synthetic=True)
+
+    def test_product_summary_excludes_sales_weights_and_imputed_photos(self):
+        self.a.handle_missing_values()
+        self.a.add_features()
+        p = self.a.products
+        p.loc[0, 'image_mean'] = np.nan
+        p['image_mean_estimate'] = p.image_mean.fillna(0)
+        stats, corr = self.a.summarize_products()
+        self.assertEqual(stats.loc['count','price'], len(p))
+        self.assertEqual(stats.loc['count','image_mean'], len(p)-1)
+        self.assertEqual(stats.loc['50%','price'], p.price.median())
+        self.assertNotIn('image_mean_estimate', corr)
+        self.assertAlmostEqual(corr.loc['price','image_mean'], p.price.corr(p.image_mean))
 
 
 class ImageTests(unittest.TestCase):
