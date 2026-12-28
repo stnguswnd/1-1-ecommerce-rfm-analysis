@@ -71,7 +71,7 @@ def run(data_dir='data', output='reports', figures='figures', allow_synthetic=Fa
         f'순매출 {a.transactions.amount.sum():.2f}는 원장 그대로다. 평균 가격 {p.price.mean():.3f}, 중앙값 {p.price.median():.3f}, 표준편차 {p.price.std():.3f}.\n\n'+
         f'상품 단위 가격-밝기 상관 {summary["price_brightness_corr"]:.6f}, 가격-이름 길이 {summary["price_name_length_corr"]:.6f}. '+
         '상관은 인과나 판매 효과가 아니다. 합성 결과는 알고리즘 작동의 증빙일 뿐 실제 마케팅 근거가 아니다.\n\n'+
-        a.segments.to_string()+'\n\n'+f'분할 고객 합 {a.segments.customers.sum()}, 매출 합 {a.segments.revenue.sum():.2f}; 집계 일치 검사 통과.\n',encoding='utf-8')
+        '\n'.join(line.rstrip() for line in a.segments.to_string().splitlines())+'\n\n'+f'분할 고객 합 {a.segments.customers.sum()}, 매출 합 {a.segments.revenue.sum():.2f}; 집계 일치 검사 통과.\n',encoding='utf-8')
     print(json.dumps(summary,ensure_ascii=False))
     return a, summary
 
