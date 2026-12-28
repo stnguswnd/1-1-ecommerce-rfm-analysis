@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-28T05:32:26.289233+00:00",
+  "example_rows": 228,
+  "example_url": "https://raw.githubusercontent.com/aberke/amazon-study/master/data/amazon-data-examples/01-Jan-2018_to_20-Mar-2023.csv",
+  "contains_sensitive_columns": true,
+  "raw_example_saved": false,
+  "dataverse_page": "JavaScript bot challenge",
+  "dataverse_api_status": 403,
+  "image_probes": [
+    {
+      "asin": "B01NBYY28W",
+      "url": "https://images.amazon.com/images/P/B01NBYY28W.01.LZZZZZZZ.jpg",
+      "error_type": "HTTPError",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "conclusion": "No 1000-row authorized multiconsumer purchase input acquired; image probe does not complete purchase-data requirement."
+}
