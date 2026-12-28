@@ -74,7 +74,7 @@ class DataAnalyzer:
         if p.image_key.dropna().duplicated().any():
             raise ValueError('each image_key must map to one product')
         self.raw_products, self.raw_transactions = p.copy(deep=True), t.copy(deep=True)
-        dates = pd.to_datetime(t.order_date, errors='coerce')
+        dates = pd.to_datetime(t.order_date, errors='coerce', format='ISO8601')
         if 'amount' not in t:
             if not {'price', 'qty'}.issubset(t):
                 raise ValueError('transactions require amount or price and qty')
@@ -115,6 +115,8 @@ class DataAnalyzer:
         if strategy != 'group_median' or column in ('customer_id', 'amount'):
             raise ValueError('only group_median on a non-ledger numeric feature is allowed')
         values = pd.to_numeric(self.products[column], errors='coerce')
+        if values.dropna().empty:
+            raise ValueError('global median is missing')
         global_median = values.median()
         if not np.isfinite(global_median):
             raise ValueError('global median is missing')
