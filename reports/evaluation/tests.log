@@ -1,0 +1,37 @@
+test_grayscale_rgba_and_resize (test_pipeline.ImageTests) ... ok
+test_invalid_image_and_safe_parser (test_pipeline.ImageTests) ... ok
+test_permutation_does_not_measure_sharpness (test_pipeline.ImageTests) ... ok
+test_uint8_one_is_not_full_white (test_pipeline.ImageTests) ... ok
+test_zero_one_mean_std (test_pipeline.ImageTests) ... ok
+test_all_missing_global_rejected (test_pipeline.PipelineTests) ... ok
+test_all_missing_group_global_fallback (test_pipeline.PipelineTests) ... ok
+test_calendar_day_cutoff_and_refund_only_account (test_pipeline.PipelineTests) ... ok
+test_duplicate_product_detected (test_pipeline.PipelineTests) ... ok
+test_frequency_proxy_same_day (test_pipeline.PipelineTests) ... ok
+test_hm_converter_preserves_complete_customer_histories (test_pipeline.PipelineTests) ... ok
+test_image_estimate_does_not_overwrite_measurement (test_pipeline.PipelineTests) ... ok
+test_image_key_cardinality_rejected (test_pipeline.PipelineTests) ... ok
+test_invalid_dates_customer_and_amount_quarantined (test_pipeline.PipelineTests) ... ok
+test_iqr_exact_boundaries (test_pipeline.PipelineTests) ... ok
+test_join_cardinality_and_leading_zero (test_pipeline.PipelineTests) ... ok
+test_ledger_cannot_be_imputed (test_pipeline.PipelineTests) ... ok
+test_line_iqr_and_invalid_threshold (test_pipeline.PipelineTests) ... ok
+test_missing_image_is_reported (test_pipeline.PipelineTests) ... ok
+test_order_frequency_same_day_and_multi_item (test_pipeline.PipelineTests) ... ok
+test_product_summary_excludes_sales_weights_and_imputed_photos (test_pipeline.PipelineTests) ... ok
+test_raw_data_unchanged_and_idempotent (test_pipeline.PipelineTests) ... ok
+test_refund_net_amount_not_purchase_frequency (test_pipeline.PipelineTests) ... ok
+test_sample_cache_mismatch_and_output_collision (test_pipeline.PipelineTests) ... ok
+test_sample_currency_selection_keeps_entire_histories (test_pipeline.PipelineTests) ... ok
+test_segments_reconcile_and_four_groups (test_pipeline.PipelineTests) ... ok
+test_synthetic_guard (test_pipeline.PipelineTests) ... ok
+test_tie_score_and_reverse_r (test_pipeline.PipelineTests) ... ok
+test_unavailable_photos_cannot_pass (test_pipeline.PipelineTests) ... ok
+test_unmatched_product_detected (test_pipeline.PipelineTests) ... ok
+test_vip_priority_and_single_assignment (test_pipeline.PipelineTests) ... ok
+test_zero_iqr (test_pipeline.PipelineTests) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.965s
+
+OK

@@ -1,5 +1,7 @@
 # 쇼핑몰에서 누가 자주 오고 많이 사는지 분석해서 단골 찾기
 
+[평가항목별 상세 답변과 코드 연결](평가항목.md) · [이번 실행 증빙](reports/evaluation/)
+
 쇼핑몰의 상품 사진과 가격을 비교하고, 고객의 마지막 구매일·주문 횟수·누적 구매액으로 단골을 찾았다.
 
 **핵심 결과**  고객 11,418명 중 VIP 860명(7.53%)이 전체 매출의 25.61%를 차지했다.
@@ -237,3 +239,11 @@ python -m venv .venv
 - 분석 로직을 Class로 구조화하여 재사용 가능한 코드를 설계하는 방법을 이해한다.
 
 </details>
+
+## 2026-12-29 평가 재실행
+
+Linux Python 3.10.12의 저장소별 `.venv`에서 전체 실행과 노트북 실행을 확인했습니다.
+평가 질문별 쉬운 설명, 실제 수치와 코드 위치는 [평가항목.md](평가항목.md)에 정리했습니다.
+`python3 -m venv`가 `ensurepip` 오류로 실패하는 환경에서는 설치된 uv가 있다면
+`uv venv --python /usr/bin/python3 .venv`와 `uv pip install --python .venv/bin/python -r requirements-dev.txt`를 사용할 수 있습니다.
+전역 Python 패키지를 바꾸지 않고 실행 증빙은 `reports/evaluation/`에 별도로 보관했습니다.
